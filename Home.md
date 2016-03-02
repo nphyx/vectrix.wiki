@@ -8,7 +8,9 @@ more familiar to Javascript developers than the C-style libraries currently avai
 Modules
 -------
 [[Documentation for the Matrices module|Matrices]]
+
 [[Documentation for the Vectors module|Vectors]]
+
 [[Documentation for the Quaternions module|Quaternions]]
 
 Philosophy
@@ -51,26 +53,18 @@ vectors.dot(vectors.dot(a,b),c);
 Functions are written to be fairly ambivalent about their input values, so you can use
 array-like objects in place of Vectrix objects in most cases:
 ```javascript
-dot([2,3], [3,4]); // works just fine
+vectors.add([2,3], [3,4]); // works just fine
 ```
 
-Objects are composed in factory functions, using Float32Array as the base object. This 
-is both for consistency with Javascript best practices, and because array-like objects 
-can't be easily extended in Javascript. "new" is not used for object instantiation!
+Objects are composed in factory functions, using Float32Array as the base object. This is both for consistency with Javascript best practices, and because array-like objects can't be easily extended in Javascript. "new" is not used for object instantiation!  
 
 Mutability
 ----------
-Since the internal representation is a Float32Array they are currently mutable, but 
-probably won't stay that way when I can figure out a good way to make them static. Treat 
-them as if they are immutable when using the library.
+Since the internal representation is a Float32Array they are currently mutable, but probably won't stay that way when I can figure out a good way to make them static. Treat them asif they are immutable when using the library. Vectrix functions do not mutate their operands internally.
 
 Design by Contract
 ------------------
-Functions are written using the [[Design by Contract|https://en.wikipedia.org/wiki/Design_by_contract]] approach, meaning they assume that you've provided valid parameters rather
-than doing a bunch of extraneous error checking. If you put garbage in, you will get
-garbage out, and Vectrix will not go to a lot of trouble to tell you how you messed up!
-This is for both performance and sanity reasons. Unit testing your code and paying
-attention to the documentation will save you a lot of headaches.
+Vectrix functions are written using the [[Design by Contract|https://en.wikipedia.org/wiki/Design_by_contract]] approach, meaning they assume that you've provided valid parameters rather than doing a bunch of extraneous error checking. If you put garbage in, you will get garbage out, and Vectrix will not go to a lot of trouble to tell you how you messed up! This is for both performance and sanity reasons. Unit testing your code and paying attention to the documentation will save you a lot of headaches.
 
 Unit Testing
 ------------
@@ -79,6 +73,7 @@ based on:
 * canonical sources (Wikipedia, textbooks, well-documented examples)
 * results from other well-established math libraries
 * hand calculations
+
 There's still a chance some of the test cases are wrong, but the intent is to improve
 that with time. 
 
