@@ -256,7 +256,7 @@ Creates an identity matrix of arbitrary dimensions.
 
 **Example**:
 ```js
-matrices.create.identity();
+matrices.create.identity(4); // a 4x4 identity matrix
 ```
 
 
@@ -266,7 +266,7 @@ matrices.create.identity();
 |------|------|-------------|
 | **n** | `int` | dimensions of the matrix |
 
-**Returns**: `matrix`identity matrix with dimensions n x n
+**Returns**: `matrix`identity matrix
 
 ***
 ## translation
@@ -276,7 +276,8 @@ Creates a translation matrix for a homogenous coordinate in 2D or 3D space.
 
 **Example**:
 ```js
-matrices.create.identity();
+let vec = vectors.create.vec3(3,4,5).toHomogenous();
+matrices.create.identity(vec); // translates by 3x, 4y, 5z
 ```
 
 
@@ -292,11 +293,11 @@ matrices.create.identity();
 ## rotateY
 ### rotateY(r)  &#x21e8; `matrix`
 
-Creates a rotation matrix around absolute Z axis of angle r.
+Creates a rotation matrix around absolute Y axis of angle r.
 
 **Example**:
 ```js
-matrices.create.rotateY();
+matrices.create.rotateY(1.5708); // 90 degree rotation around Y axis
 ```
 
 
@@ -312,11 +313,11 @@ matrices.create.rotateY();
 ## rotateX
 ### rotateX(r)  &#x21e8; `matrix`
 
-Creates a rotation matrix around absolute Z axis of angle r.
+Creates a rotation matrix around absolute X axis of angle r.
 
 **Example**:
 ```js
-matrices.create.rotateX();
+matrices.create.rotateX(1.5708); // 90 degree rotation around X axis
 ```
 
 
@@ -336,7 +337,7 @@ Creates a rotation matrix around absolute Z axis of angle r.
 
 **Example**:
 ```js
-matrices.create.rotateZ();
+matrices.create.rotateZ(1.5708); // 90 degree rotation around Z axis
 ```
 
 
