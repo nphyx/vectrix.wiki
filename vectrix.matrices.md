@@ -9,6 +9,8 @@
 
 Flattens an array. Used for flattening arguments passed to factories.
 
+| name | type | description |
+|------|------|-------------|
 
 
 ### plus(a, b) 
@@ -21,8 +23,6 @@ Add two matrices together.
 |------|------|-------------|
 | **a** |  | first matrix |
 
-| name | type | description |
-|------|------|-------------|
 | **b** |  | second matrix |
 
 **Returns**: , sum matrix
@@ -38,8 +38,6 @@ Subtract matrices.
 |------|------|-------------|
 | **a** |  | first matrix |
 
-| name | type | description |
-|------|------|-------------|
 | **b** |  | second matrix |
 
 **Returns**: , difference matrix
@@ -55,8 +53,6 @@ Multiply multiple matrices.
 |------|------|-------------|
 | **a** |  | first matrix |
 
-| name | type | description |
-|------|------|-------------|
 | **b** |  | second matrix |
 
 **Returns**: , matrix dot product
@@ -70,8 +66,6 @@ Multiply multiple matrices.
 |------|------|-------------|
 | **matrix** |  |  |
 
-| name | type | description |
-|------|------|-------------|
 | **n** |  | column number (zero indexed) |
 
 **Returns**: , a single column from a matrix
@@ -85,8 +79,6 @@ Multiply multiple matrices.
 |------|------|-------------|
 | **matrix** |  |  |
 
-| name | type | description |
-|------|------|-------------|
 | **n** |  | row number (zero indexed) |
 
 **Returns**: , a single row from a matrix
@@ -94,6 +86,8 @@ Multiply multiple matrices.
 
 ### toArray() 
 
+| name | type | description |
+|------|------|-------------|
 **Returns**: , matrix values as flat array
 
 
@@ -107,12 +101,8 @@ Factory for creating generic matrices.
 |------|------|-------------|
 | **rows** |  | matrix rows |
 
-| name | type | description |
-|------|------|-------------|
 | **cols** |  | matrix columsn |
 
-| name | type | description |
-|------|------|-------------|
 | **values** |  | matrix values as an array |
 
 **Returns**: , matrix

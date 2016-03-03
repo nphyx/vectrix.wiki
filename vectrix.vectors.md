@@ -161,12 +161,8 @@ Perform a linear interpolation between two vectors.
 |------|------|-------------|
 | **a** | `vector` | first operand |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector` | second operand |
 
-| name | type | description |
-|------|------|-------------|
 | **t** | `float` | interval |
 
 **Returns**: , vector
@@ -182,20 +178,12 @@ Perform a cubic bezier interpolation
 |------|------|-------------|
 | **a** | `vector` | start point |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector` | first control point |
 
-| name | type | description |
-|------|------|-------------|
 | **c** | `vector` | second control point |
 
-| name | type | description |
-|------|------|-------------|
 | **d** | `vector` | end point |
 
-| name | type | description |
-|------|------|-------------|
 | **t** | `float` | interval |
 
 **Returns**: , vector
@@ -211,8 +199,6 @@ Find the angle between two vectors in radians.
 |------|------|-------------|
 | **a** | `vector` | first operand |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector` | second operand |
 
 **Returns**: , vector
@@ -228,8 +214,6 @@ Find the distance between two vectors.
 |------|------|-------------|
 | **a** | `vector` | first operand |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector` | second operand |
 
 **Returns**: `float`, distance
@@ -247,8 +231,6 @@ vector*matrix and scalar products).
 |------|------|-------------|
 | **a** | `vector` | first operand |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector | float` | second operand |
 
 **Returns**: `matrix | float`, product of a and b
@@ -265,8 +247,6 @@ crossed with implicit z=0
 |------|------|-------------|
 | **a** | `vector` | first operand |
 
-| name | type | description |
-|------|------|-------------|
 | **b** | `vector | float` | second operand |
 
 **Returns**: `vector`, cross product
@@ -284,8 +264,6 @@ ah, less convenient.
 |------|------|-------------|
 | **len** | `int` | [2...4] vector length |
 
-| name | type | description |
-|------|------|-------------|
 | **args** | `mixed` | values in any combination of array-like and scalar values |
 
 **Returns**: `vector`
@@ -295,6 +273,8 @@ ah, less convenient.
 
 Creates a 2d vector.
 
+| name | type | description |
+|------|------|-------------|
 **Returns**: `vector`
 
 
@@ -302,6 +282,8 @@ Creates a 2d vector.
 
 Creates a 3d vector.
 
+| name | type | description |
+|------|------|-------------|
 **Returns**: `vector`
 
 
@@ -309,6 +291,8 @@ Creates a 3d vector.
 
 Creates a 4d vector.
 
+| name | type | description |
+|------|------|-------------|
 **Returns**: `vector`
 
 

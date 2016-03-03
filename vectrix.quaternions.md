@@ -9,6 +9,8 @@
 
 Adds x,y,z,w aliases to a quaternion.
 
+| name | type | description |
+|------|------|-------------|
 
 
 ### slerp(a, b, t) 
@@ -21,12 +23,8 @@ Performs a spherical linear interpolation between a and b
 |------|------|-------------|
 | **a** |  | first quaternion |
 
-| name | type | description |
-|------|------|-------------|
 | **b** |  | second quaternion |
 
-| name | type | description |
-|------|------|-------------|
 | **t** |  | interval [0...1] |
 
 **Returns**: , quaternion
@@ -63,6 +61,8 @@ of (x,y,z,w) where x,y,z are the vector component and w is the scalar component.
 
 Creates an identity quaternion [0,0,0,1].
 
+| name | type | description |
+|------|------|-------------|
 **Returns**: , quaternion
 
 
