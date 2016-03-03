@@ -27,8 +27,8 @@
 
 #Functions
 ***
-### flatten
-flatten()  &#x21e8; 
+## flatten
+### flatten()  &#x21e8; 
 
 Flattens an array. Used for flattening arguments passed to factories.
 
@@ -37,10 +37,9 @@ Flattens an array. Used for flattening arguments passed to factories.
 
 
 
-
 ***
-### plus
-plus(a, b)  &#x21e8; 
+## plus
+### plus(a, b)  &#x21e8; 
 
 Add two matrices together.
 
@@ -55,10 +54,9 @@ Add two matrices together.
 
 **Returns**: sum matrix
 
-
 ***
-### minus
-minus(a, b)  &#x21e8; 
+## minus
+### minus(a, b)  &#x21e8; 
 
 Subtract matrices.
 
@@ -73,10 +71,9 @@ Subtract matrices.
 
 **Returns**: difference matrix
 
-
 ***
-### dot
-dot(a, b)  &#x21e8; 
+## dot
+### dot(a, b)  &#x21e8; 
 
 Multiply multiple matrices.
 
@@ -91,10 +88,9 @@ Multiply multiple matrices.
 
 **Returns**: matrix dot product
 
-
 ***
-### col
-col(matrix, n)  &#x21e8; 
+## col
+### col(matrix, n)  &#x21e8; 
 
 
 
@@ -108,10 +104,9 @@ col(matrix, n)  &#x21e8;
 
 **Returns**: a single column from a matrix
 
-
 ***
-### row
-row(matrix, n)  &#x21e8; 
+## row
+### row(matrix, n)  &#x21e8; 
 
 
 
@@ -125,10 +120,9 @@ row(matrix, n)  &#x21e8;
 
 **Returns**: a single row from a matrix
 
-
 ***
-### toArray
-toArray()  &#x21e8; 
+## toArray
+### toArray()  &#x21e8; 
 
 
 
@@ -137,10 +131,9 @@ toArray()  &#x21e8;
 
 **Returns**: matrix values as flat array
 
-
 ***
-### create
-create(rows, cols, values)  &#x21e8; 
+## create
+### create(rows, cols, values)  &#x21e8; 
 
 Factory for creating generic matrices.
 
@@ -155,10 +148,6 @@ Factory for creating generic matrices.
 | **values** |  | matrix values as an array |
 
 **Returns**: matrix
-
-
-
-
 
 
 
