@@ -116,7 +116,6 @@ are available. vec2s only support x/y because r/g is not useful.
 
 
 
-* * *
 
 ### vectrix&#x2F;vectors.homogenous(a) 
 
@@ -274,7 +273,6 @@ Creates a 4d vector.
 
 
 
-* * *
 
 
 

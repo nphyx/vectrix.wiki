@@ -4,7 +4,6 @@
 
 
 
-* * *
 
 ### vectrix&#x2F;matrices.flatten() 
 
@@ -94,7 +93,6 @@ Factory for creating generic matrices.
 
 
 
-* * *
 
 
 

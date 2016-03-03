@@ -4,7 +4,6 @@
 
 
 
-* * *
 
 ### defineAliases() 
 
@@ -69,7 +68,6 @@ Creates a quaternion, calculating the w value from provided x, y, z coordinates.
 
 
 
-* * *
 
 
 
