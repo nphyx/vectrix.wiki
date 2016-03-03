@@ -201,7 +201,7 @@ matrix.row(2); // method
 
 ***
 ## toArray
-### toArray(a)  &#x21e8; `matrix`
+### toArray(a)  &#x21e8; `array`
 
 Get the basic array representation of a matrix.
 
@@ -218,7 +218,7 @@ matrix.toArray(); // method
 |------|------|-------------|
 | **a** | `matrix` | Get the basic array representation of a matrix. |
 
-**Returns**: `matrix`values as flat array
+**Returns**: `array`values as flat array
 
 ***
 ## create
