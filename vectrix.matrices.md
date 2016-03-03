@@ -3,6 +3,20 @@
 * [Description &amp; Usage](#description)
 * [Functions](#functions)
 
+ - [plus](#plus)
+
+ - [minus](#minus)
+
+ - [dot](#dot)
+
+ - [col](#col)
+
+ - [row](#row)
+
+ - [toArray](#toArray)
+
+ - [create](#create)
+
 # Description
 Matrices
 ========
@@ -69,150 +83,146 @@ do that too using `mat.row(N)` and `mat.col(N)`:
 ```javascript
 first.row(0); // matrix(2,1,[1,2])
 first.col(1); // matrix(1,2,[2,4])
-`
+```
 
 
 
 
 #Functions
-
-
-# vectrix&#x2F;matrices
-
-* [Description &amp; Usage](#description)
-* [Functions](#functions)
-
- - [flatten](#flatten)
-
- - [plus](#plus)
-
- - [minus](#minus)
-
- - [dot](#dot)
-
- - [col](#col)
-
- - [row](#row)
-
- - [toArray](#toArray)
-
- - [create](#create)
-
-# Description
-
-
-
-
-
-#Functions
-***
-## flatten
-### flatten()  &#x21e8; 
-
-Flattens an array. Used for flattening arguments passed to factories.
-
-
-
-
-
-
 ***
 ## plus
-### plus(a, b)  &#x21e8; 
+### plus(a, b)  &#x21e8; `matrix`
 
 Add two matrices together.
 
+**Example**:
+```js
+plus(matrix, anotherMatrix); // function
+matrix.plus(anotherMatrix); // method
+```
 
 
 **Parameters**
 
 | name | type | description |
 |------|------|-------------|
-| **a** |  | first matrix |
-| **b** |  | second matrix |
+| **a** | `matrix` | first matrix |
+| **b** | `matrix` | second matrix |
 
-**Returns**: sum matrix
+**Returns**: `matrix`
 
 ***
 ## minus
-### minus(a, b)  &#x21e8; 
+### minus(a, b)  &#x21e8; `matrix`
 
 Subtract matrices.
 
+**Example**:
+```js
+minus(matrix, anotherMatrix); // function
+matrix.minus(anotherMatrix); // method
+```
 
 
 **Parameters**
 
 | name | type | description |
 |------|------|-------------|
-| **a** |  | first matrix |
-| **b** |  | second matrix |
+| **a** | `matrix` | first matrix |
+| **b** | `matrix` | second matrix |
 
-**Returns**: difference matrix
+**Returns**: `matrix`
 
 ***
 ## dot
-### dot(a, b)  &#x21e8; 
+### dot(a, b)  &#x21e8; `matrix`
 
-Multiply multiple matrices.
+Multiply matrices.
 
+**Example**:
+```js
+dot(matrix, anotherMatrix); // function 
+matrix.dot(anotherMatrix); // method
+```
 
 
 **Parameters**
 
 | name | type | description |
 |------|------|-------------|
-| **a** |  | first matrix |
-| **b** |  | second matrix |
+| **a** | `matrix` | first matrix |
+| **b** | `matrix` | second matrix |
 
-**Returns**: matrix dot product
+**Returns**: `matrix`
 
 ***
 ## col
-### col(matrix, n)  &#x21e8; 
+### col(a, column)  &#x21e8; `matrix`
 
+Get a single column from a matrix.
 
+**Example**:
+```js
+col(matrix, 2); // function
+matrix.col(2); // method
+```
 
 
 **Parameters**
 
 | name | type | description |
 |------|------|-------------|
-| **matrix** |  |  |
-| **n** |  | column number (zero indexed) |
+| **a** | `matrix` | source matrix |
+| **column** | `n` | number (zero indexed) |
 
-**Returns**: a single column from a matrix
+**Returns**: `matrix`a single column from the source matrix
 
 ***
 ## row
-### row(matrix, n)  &#x21e8; 
+### row(a, row)  &#x21e8; `matrix`
 
+Get a single row from a matrix.
 
+**Example**:
+```js
+row(matrix, 2); // function
+matrix.row(2); // method
+```
 
 
 **Parameters**
 
 | name | type | description |
 |------|------|-------------|
-| **matrix** |  |  |
-| **n** |  | row number (zero indexed) |
+| **a** | `matrix` | source matrix |
+| **row** | `n` | number (zero indexed) |
 
-**Returns**: a single row from a matrix
+**Returns**: `matrix`a single row from the source matrix
 
 ***
 ## toArray
-### toArray()  &#x21e8; 
+### toArray(a)  &#x21e8; `matrix`
+
+Get the basic array representation of a matrix.
+
+**Example**:
+```js
+toArray(matrix); // function
+matrix.toArray(); // method
+```
 
 
+**Parameters**
 
+| name | type | description |
+|------|------|-------------|
+| **a** | `matrix` | Get the basic array representation of a matrix. |
 
-
-
-**Returns**: matrix values as flat array
+**Returns**: `matrix`values as flat array
 
 ***
 ## create
-### create(rows, cols, values)  &#x21e8; 
+### create(rows, cols, values)  &#x21e8; `matrix`
 
 Factory for creating generic matrices.
 
@@ -222,11 +232,11 @@ Factory for creating generic matrices.
 
 | name | type | description |
 |------|------|-------------|
-| **rows** |  | matrix rows |
-| **cols** |  | matrix columsn |
-| **values** |  | matrix values as an array |
+| **rows** | `int` | matrix rows |
+| **cols** | `int` | matrix columsn |
+| **values** | `array-like` | matrix values as an array |
 
-**Returns**: matrix
+**Returns**: `matrix`
 
 
 
