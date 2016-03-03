@@ -125,10 +125,8 @@ a vector because it's not really useful to do so.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | Homogenous coordinates for a vector. Note this does not return
+|------|------|-------------|| **a** | `vector` | Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so. |
-
 **Returns**: , matrix
 
 
@@ -139,9 +137,7 @@ Normalize a vector.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | vector to normalize |
-
+|------|------|-------------|| **a** | `vector` | vector to normalize |
 **Returns**: , vector
 
 **Example**:
@@ -158,13 +154,7 @@ Perform a linear interpolation between two vectors.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-
-| **b** | `vector` | second operand |
-
-| **t** | `float` | interval |
-
+|------|------|-------------|| **a** | `vector` | first operand || **b** | `vector` | second operand || **t** | `float` | interval |
 **Returns**: , vector
 
 
@@ -175,17 +165,7 @@ Perform a cubic bezier interpolation
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | start point |
-
-| **b** | `vector` | first control point |
-
-| **c** | `vector` | second control point |
-
-| **d** | `vector` | end point |
-
-| **t** | `float` | interval |
-
+|------|------|-------------|| **a** | `vector` | start point || **b** | `vector` | first control point || **c** | `vector` | second control point || **d** | `vector` | end point || **t** | `float` | interval |
 **Returns**: , vector
 
 
@@ -196,11 +176,7 @@ Find the angle between two vectors in radians.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-
-| **b** | `vector` | second operand |
-
+|------|------|-------------|| **a** | `vector` | first operand || **b** | `vector` | second operand |
 **Returns**: , vector
 
 
@@ -211,11 +187,7 @@ Find the distance between two vectors.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-
-| **b** | `vector` | second operand |
-
+|------|------|-------------|| **a** | `vector` | first operand || **b** | `vector` | second operand |
 **Returns**: `float`, distance
 
 
@@ -228,11 +200,7 @@ vector*matrix and scalar products).
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-
-| **b** | `vector | float` | second operand |
-
+|------|------|-------------|| **a** | `vector` | first operand || **b** | `vector | float` | second operand |
 **Returns**: `matrix | float`, product of a and b
 
 
@@ -244,11 +212,7 @@ crossed with implicit z=0
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-
-| **b** | `vector | float` | second operand |
-
+|------|------|-------------|| **a** | `vector` | first operand || **b** | `vector | float` | second operand |
 **Returns**: `vector`, cross product
 
 
@@ -261,11 +225,7 @@ ah, less convenient.
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
-| **len** | `int` | [2...4] vector length |
-
-| **args** | `mixed` | values in any combination of array-like and scalar values |
-
+|------|------|-------------|| **len** | `int` | [2...4] vector length || **args** | `mixed` | values in any combination of array-like and scalar values |
 **Returns**: `vector`
 
 
