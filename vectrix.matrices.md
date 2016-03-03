@@ -15,6 +15,8 @@
 
  - [toArray](#toArray)
 
+ - [matToString](#matToString)
+
  - [create](#create)
 
  - [identity](#identity)
@@ -43,16 +45,16 @@ Create a 2x2 matrix using `create(rows, columns, values)`:
 let mat = matrices.create(2,2,[0,1, 2,3]);
 ```
 
-Add two matrices using `a.add(b)`:
+Add two matrices using `a.plus(b)`:
 ```javascript
 let first =  matrices.create(2,2,[1,2, 3,4]);
 let second = matrices.create(2,2,[3,4, 5,6]);
-let sum = first.add(second);
+let sum = first.plus(second);
 ```
 
-Subtract two matrices with `a.sub(b)`:
+Subtract two matrices with `a.minus(b)`:
 ```javascript
-let diff = second.sub(first);
+let diff = second.minus(first);
 ```
 
 Get the dot product of two matrices via `a.dot(b)`:
@@ -229,6 +231,27 @@ matrix.toArray(); // method
 | **a** | `matrix` | Get the basic array representation of a matrix. |
 
 **Returns**: `array`values as flat array
+
+***
+## matToString
+### matToString(a)  &#x21e8; `string`
+
+Get a nicely formatted string representation of a matrix.
+
+**Example**:
+```js
+matToString(matrix); // function
+matrix.toString(); // method
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `matrix` | Get a nicely formatted string representation of a matrix. |
+
+**Returns**: `string`
 
 ***
 ## create

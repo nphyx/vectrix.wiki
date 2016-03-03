@@ -19,6 +19,8 @@
 
  - [cross](#cross)
 
+ - [vecToString](#vecToString)
+
  - [create](#create)
 
  - [vec2](#vec2)
@@ -290,6 +292,27 @@ crossed with implicit z=0
 | **b** | `vector | float` | second operand |
 
 **Returns**: `vector`cross product
+
+***
+## vecToString
+### vecToString(a)  &#x21e8; `string`
+
+Get a string representation of a vector.
+
+**Example**:
+```js
+vectors.create.vec2([23,1]).toString(); // vec2(23.00, 1.00)
+vecToString(vectors.create.vec2([23,1])); // vec2(23.00, 1.00)
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | input vector |
+
+**Returns**: `string`
 
 ***
 ## create
