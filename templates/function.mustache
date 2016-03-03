@@ -1,9 +1,16 @@
-### {{name}}({{#paramsString}}{{paramsString}}{{/paramsString}}) {{#version}}{{version}}{{/version}}
+## {{name}}({{#paramsString}}{{paramsString}}{{/paramsString}}) {{#version}}{{version}}{{/version}}
 
 {{#description}}
 {{{description}}}
 
 {{/description}}
+
+{{#examples}}
+**Example**:
+```js
+{{{examples}}}
+```
+
 {{#deprecated}}
 Deprecated: {{{deprecated}}}
 
@@ -22,11 +29,5 @@ Deprecated: {{{deprecated}}}
 {{#returns}}
 **Returns**: {{#typesString}}`{{typesString}}`{{/typesString}}{{#description}}{{{description}}}{{/description}}
 {{/returns}}
-
-{{#examples}}
-**Example**:
-```js
-{{{examples}}}
-```
 
 {{/examples}}
