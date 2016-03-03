@@ -39,7 +39,7 @@ vector*matrix and scalar products).</p>
 <dd><p>Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0</p>
 </dd>
-<dt><a href="#create">create(len, args)</a> ⇒</dt>
+<dt><a href="#create">create(len, args)</a> ⇒ <code>vector</code></dt>
 <dd><p>Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they&#39;re initialized faster but...
 ah, less convenient.</p>
@@ -155,13 +155,12 @@ crossed with implicit z=0
 | b | <code>vector</code> &#124; <code>float</code> | second operand |
 
 <a name="create"></a>
-## create(len, args) ⇒
+## create(len, args) ⇒ <code>vector</code>
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
 ah, less convenient.
 
 **Kind**: global function  
-**Returns**: vector  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -169,26 +168,23 @@ ah, less convenient.
 | args | <code>mixed</code> | values in any combination of array-like and scalar values |
 
 
-* [create(len, args)](#create) ⇒
-    * [.vec2()](#create.vec2) ⇒
-    * [.vec3()](#create.vec3) ⇒
-    * [.vec4()](#create.vec4) ⇒
+* [create(len, args)](#create) ⇒ <code>vector</code>
+    * [.vec2()](#create.vec2) ⇒ <code>vector</code>
+    * [.vec3()](#create.vec3) ⇒ <code>vector</code>
+    * [.vec4()](#create.vec4) ⇒ <code>vector</code>
 
 <a name="create.vec2"></a>
-### create.vec2() ⇒
+### create.vec2() ⇒ <code>vector</code>
 Creates a 2d vector.
 
 **Kind**: static method of <code>[create](#create)</code>  
-**Returns**: vector  
 <a name="create.vec3"></a>
-### create.vec3() ⇒
+### create.vec3() ⇒ <code>vector</code>
 Creates a 3d vector.
 
 **Kind**: static method of <code>[create](#create)</code>  
-**Returns**: vector  
 <a name="create.vec4"></a>
-### create.vec4() ⇒
+### create.vec4() ⇒ <code>vector</code>
 Creates a 4d vector.
 
 **Kind**: static method of <code>[create](#create)</code>  
-**Returns**: vector  
