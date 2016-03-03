@@ -17,16 +17,6 @@
 
  - [create](#create)
 
- - [identity](#identity)
-
- - [translation](#translation)
-
- - [rotateY](#rotateY)
-
- - [rotateX](#rotateX)
-
- - [rotateZ](#rotateZ)
-
 # Description
 Matrices
 ========
@@ -247,107 +237,6 @@ Factory for creating generic matrices.
 | **values** | `array-like` | matrix values as an array |
 
 **Returns**: `matrix`
-
-***
-## identity
-### identity(n)  &#x21e8; `matrix`
-
-Creates an identity matrix of arbitrary dimensions.
-
-**Example**:
-```js
-matrices.create.identity(4); // a 4x4 identity matrix
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **n** | `int` | dimensions of the matrix |
-
-**Returns**: `matrix`identity matrix
-
-***
-## translation
-### translation(v)  &#x21e8; `matrix`
-
-Creates a translation matrix for a homogenous coordinate in 2D or 3D space.
-
-**Example**:
-```js
-let vec = vectors.create.vec3(3,4,5).toHomogenous();
-matrices.create.identity(vec); // translates by 3x, 4y, 5z
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **v** | `vector` | vector representing the distance to translate |
-
-**Returns**: `matrix`3x3 or 4x4 matrix
-
-***
-## rotateY
-### rotateY(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute Y axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateY(1.5708); // 90 degree rotation around Y axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
-
-***
-## rotateX
-### rotateX(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute X axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateX(1.5708); // 90 degree rotation around X axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
-
-***
-## rotateZ
-### rotateZ(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute Z axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateZ(1.5708); // 90 degree rotation around Z axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
 
 
 
