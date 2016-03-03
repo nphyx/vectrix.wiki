@@ -7,11 +7,11 @@ more familiar to Javascript developers than the C-style libraries currently avai
 
 Modules
 -------
-[[Documentation for the Matrices module|Matrices]]
+[[Documentation for the Matrices module|vectrix.matrices]]
 
-[[Documentation for the Vectors module|Vectors]]
+[[Documentation for the Vectors module|vectrix.vectors]]
 
-[[Documentation for the Quaternions module|Quaternions]]
+[[Documentation for the Quaternions module|vectrix.quaternions]]
 
 Philosophy
 ==========
@@ -42,18 +42,18 @@ with the object bound to the first parameter. "this" is not used. Thus,
 let a = vectors.vec2([0,2]);
 let b = vectors.vec2([3,4]);
 let c = vectors.vec2([2,3]);
-a.dot(b).dot(c);
+a.times(b).times(c);
 ```
 is equivalent to:
 ```javascript
 [...]
-vectors.dot(vectors.dot(a,b),c);
+vectors.times(vectors.times(a,b),c);
 ```
 
 Functions are written to be fairly ambivalent about their input values, so you can use
 array-like objects in place of Vectrix objects in most cases:
 ```javascript
-vectors.add([2,3], [3,4]); // works just fine
+vectors.plus([2,3], [3,4]); // works just fine, but you get a vec2 back
 ```
 
 Objects are composed in factory functions, using Float32Array as the base object. This is both for consistency with Javascript best practices, and because array-like objects can't be easily extended in Javascript. "new" is not used for object instantiation!  
