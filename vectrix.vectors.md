@@ -3,6 +3,8 @@
 The vectors module contains functions and objects related to 2d, 3d, and 4d vectors.
 Vectors are composed from columnar matrices, so they support all the methods that
 [[vectrix.matrices|matrices]] do.
+[Usage](#Usage)
+[Functions](#Functions)
 
 Usage
 -----
@@ -119,7 +121,7 @@ are available. vec2s only support x/y because r/g is not useful.
 
 #Functions
 ***
-### homogenous(a)  &#x21e8; 
+### homogenous(a)  &#x21e8; `matrix`
 
 Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so.
@@ -132,11 +134,11 @@ a vector because it's not really useful to do so.
 |------|------|-------------|
 | **a** | `vector` | input vector |
 
-**Returns**: matrix
+**Returns**: `matrix`
 
 
 ***
-### normalize(a)  &#x21e8; 
+### normalize(a)  &#x21e8; `vector`
 
 Normalize a vector.
 
@@ -153,11 +155,11 @@ vector.normalize(); // method style
 |------|------|-------------|
 | **a** | `vector` | vector to normalize |
 
-**Returns**: vector
+**Returns**: `vector`
 
 
 ***
-### lerp(a, b, t)  &#x21e8; 
+### lerp(a, b, t)  &#x21e8; `vector`
 
 Perform a linear interpolation between two vectors.
 
@@ -171,11 +173,11 @@ Perform a linear interpolation between two vectors.
 | **b** | `vector` | second operand |
 | **t** | `float` | interval |
 
-**Returns**: vector
+**Returns**: `vector`
 
 
 ***
-### cubic(a, b, c, d, t)  &#x21e8; 
+### cubic(a, b, c, d, t)  &#x21e8; `vector`
 
 Perform a cubic bezier interpolation
 
@@ -191,11 +193,11 @@ Perform a cubic bezier interpolation
 | **d** | `vector` | end point |
 | **t** | `float` | interval |
 
-**Returns**: vector
+**Returns**: `vector`
 
 
 ***
-### angle(a, b)  &#x21e8; 
+### angle(a, b)  &#x21e8; `vector`
 
 Find the angle between two vectors in radians.
 
@@ -208,7 +210,7 @@ Find the angle between two vectors in radians.
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 
-**Returns**: vector
+**Returns**: `vector`
 
 
 ***
