@@ -118,22 +118,22 @@ are available. vec2s only support x/y because r/g is not useful.
 
 
 #Functions
-## homogenous(a) 
+## homogenous(a)  &#x21e8; 
 
 Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so.
 
 
+
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | input vector |
 
 **Returns**: matrix
 
 
-## normalize(a) 
+## normalize(a)  &#x21e8; 
 
 Normalize a vector.
 
@@ -143,24 +143,24 @@ normalize(vector); // function style
 vector.normalize(); // method style
 ```
 
+
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | vector to normalize |
 
 **Returns**: vector
 
 
-## lerp(a, b, t) 
+## lerp(a, b, t)  &#x21e8; 
 
 Perform a linear interpolation between two vectors.
+
 
 
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 | **t** | `float` | interval |
@@ -168,15 +168,15 @@ Perform a linear interpolation between two vectors.
 **Returns**: vector
 
 
-## cubic(a, b, c, d, t) 
+## cubic(a, b, c, d, t)  &#x21e8; 
 
 Perform a cubic bezier interpolation
+
 
 
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | start point |
 | **b** | `vector` | first control point |
 | **c** | `vector` | second control point |
@@ -186,109 +186,112 @@ Perform a cubic bezier interpolation
 **Returns**: vector
 
 
-## angle(a, b) 
+## angle(a, b)  &#x21e8; 
 
 Find the angle between two vectors in radians.
+
 
 
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 
 **Returns**: vector
 
 
-## distance(a, b) 
+## distance(a, b)  &#x21e8; `float`
 
 Find the distance between two vectors.
+
 
 
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 
 **Returns**: `float`distance
 
 
-## times(a, b) 
+## times(a, b)  &#x21e8; `matrix | float`
 
 Vector times product for matching vector types. Accepts vectors or generic arrays, 
 or defaults up to the matrix times product if the vectors don't match (which supports
 vector*matrix and scalar products).
 
 
+
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
 
 **Returns**: `matrix | float`product of a and b
 
 
-## cross(a, b) 
+## cross(a, b)  &#x21e8; `vector`
 
 Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0
 
 
+
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
 
 **Returns**: `vector`cross product
 
 
-## create(len, args) 
+## create(len, args)  &#x21e8; `vector`
 
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
 ah, less convenient.
 
 
+
 **Parameters**
 
 | name | type | description |
-|------|------|-------------|
 | **len** | `int` | [2...4] vector length |
 | **args** | `mixed` | values in any combination of array-like and scalar values |
 
 **Returns**: `vector`
 
 
-## vec2() 
+## vec2()  &#x21e8; `vector`
 
 Creates a 2d vector.
 
 
 
 
+
 **Returns**: `vector`
 
 
-## vec3() 
+## vec3()  &#x21e8; `vector`
 
 Creates a 3d vector.
 
 
 
 
+
 **Returns**: `vector`
 
 
-## vec4() 
+## vec4()  &#x21e8; `vector`
 
 Creates a 4d vector.
+
 
 
 
