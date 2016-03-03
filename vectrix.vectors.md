@@ -39,11 +39,26 @@ vector*matrix and scalar products).</p>
 <dd><p>Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0</p>
 </dd>
-<dt><a href="#create">create(len, args)</a> ⇒ <code>vector</code></dt>
-<dd><p>Creates a new vector. Note that vectors created directly with this function
-will not have convenience aliases, meaning they&#39;re initialized faster but...
-ah, less convenient.</p>
-</dd>
+<dt><a href="#create
+Creates a new vector. Note that vectors created directly with this function
+will not have convenience aliases, meaning theyre initialized faster but...
+ah, less convenient.">create
+Creates a new vector. Note that vectors created directly with this function
+will not have convenience aliases, meaning theyre initialized faster but...
+ah, less convenient.(len, args)</a> ⇒ <code>vector</code></dt>
+<dd></dd>
+<dt><a href="#create.vec2
+Creates a 2d vector.">create.vec2
+Creates a 2d vector.()</a> ⇒ <code>vector</code></dt>
+<dd></dd>
+<dt><a href="#create.vec3
+Creates a 3d vector.">create.vec3
+Creates a 3d vector.()</a> ⇒ <code>vector</code></dt>
+<dd></dd>
+<dt><a href="#create.vec4
+Creates a 4d vector.">create.vec4
+Creates a 4d vector.()</a> ⇒ <code>vector</code></dt>
+<dd></dd>
 </dl>
 
 <a name="module_vectrix/vectors"></a>
@@ -154,12 +169,14 @@ crossed with implicit z=0
 | a | <code>vector</code> | first operand |
 | b | <code>vector</code> &#124; <code>float</code> | second operand |
 
-<a name="create"></a>
-## create(len, args) ⇒ <code>vector</code>
+<a name="create
 Creates a new vector. Note that vectors created directly with this function
-will not have convenience aliases, meaning they're initialized faster but...
-ah, less convenient.
-
+will not have convenience aliases, meaning theyre initialized faster but...
+ah, less convenient."></a>
+## create
+Creates a new vector. Note that vectors created directly with this function
+will not have convenience aliases, meaning theyre initialized faster but...
+ah, less convenient.(len, args) ⇒ <code>vector</code>
 **Kind**: global function  
 
 | Param | Type | Description |
@@ -167,24 +184,18 @@ ah, less convenient.
 | len | <code>int</code> | [2...4] vector length |
 | args | <code>mixed</code> | values in any combination of array-like and scalar values |
 
-
-* [create(len, args)](#create) ⇒ <code>vector</code>
-    * [.vec2()](#create.vec2) ⇒ <code>vector</code>
-    * [.vec3()](#create.vec3) ⇒ <code>vector</code>
-    * [.vec4()](#create.vec4) ⇒ <code>vector</code>
-
-<a name="create.vec2"></a>
-### create.vec2() ⇒ <code>vector</code>
-Creates a 2d vector.
-
-**Kind**: static method of <code>[create](#create)</code>  
-<a name="create.vec3"></a>
-### create.vec3() ⇒ <code>vector</code>
-Creates a 3d vector.
-
-**Kind**: static method of <code>[create](#create)</code>  
-<a name="create.vec4"></a>
-### create.vec4() ⇒ <code>vector</code>
-Creates a 4d vector.
-
-**Kind**: static method of <code>[create](#create)</code>  
+<a name="create.vec2
+Creates a 2d vector."></a>
+## create.vec2
+Creates a 2d vector.() ⇒ <code>vector</code>
+**Kind**: global function  
+<a name="create.vec3
+Creates a 3d vector."></a>
+## create.vec3
+Creates a 3d vector.() ⇒ <code>vector</code>
+**Kind**: global function  
+<a name="create.vec4
+Creates a 4d vector."></a>
+## create.vec4
+Creates a 4d vector.() ⇒ <code>vector</code>
+**Kind**: global function  
