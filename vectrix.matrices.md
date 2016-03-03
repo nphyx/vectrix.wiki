@@ -5,89 +5,115 @@
 
 
 
-### vectrix&#x2F;matrices.flatten() 
+### flatten() 
 
 Flattens an array. Used for flattening arguments passed to factories.
 
 
 
-### vectrix&#x2F;matrices.plus(a, b) 
+### plus(a, b) 
 
 Add two matrices together.
 
 **Parameters**
 
-**a**: , first matrix
+| name | type | description |
+|------|------|-------------|
+| **a** |  | first matrix |
 
-**b**: , second matrix
+| name | type | description |
+|------|------|-------------|
+| **b** |  | second matrix |
 
 **Returns**: , sum matrix
 
 
-### vectrix&#x2F;matrices.minus(a, b) 
+### minus(a, b) 
 
 Subtract matrices.
 
 **Parameters**
 
-**a**: , first matrix
+| name | type | description |
+|------|------|-------------|
+| **a** |  | first matrix |
 
-**b**: , second matrix
+| name | type | description |
+|------|------|-------------|
+| **b** |  | second matrix |
 
 **Returns**: , difference matrix
 
 
-### vectrix&#x2F;matrices.dot(a, b) 
+### dot(a, b) 
 
 Multiply multiple matrices.
 
 **Parameters**
 
-**a**: , first matrix
+| name | type | description |
+|------|------|-------------|
+| **a** |  | first matrix |
 
-**b**: , second matrix
+| name | type | description |
+|------|------|-------------|
+| **b** |  | second matrix |
 
 **Returns**: , matrix dot product
 
 
-### vectrix&#x2F;matrices.col(matrix, n) 
+### col(matrix, n) 
 
 **Parameters**
 
-**matrix**: 
+| name | type | description |
+|------|------|-------------|
+| **matrix** |  |  |
 
-**n**: , column number (zero indexed)
+| name | type | description |
+|------|------|-------------|
+| **n** |  | column number (zero indexed) |
 
 **Returns**: , a single column from a matrix
 
 
-### vectrix&#x2F;matrices.row(matrix, n) 
+### row(matrix, n) 
 
 **Parameters**
 
-**matrix**: 
+| name | type | description |
+|------|------|-------------|
+| **matrix** |  |  |
 
-**n**: , row number (zero indexed)
+| name | type | description |
+|------|------|-------------|
+| **n** |  | row number (zero indexed) |
 
 **Returns**: , a single row from a matrix
 
 
-### vectrix&#x2F;matrices.toArray() 
+### toArray() 
 
 **Returns**: , matrix values as flat array
 
 
-### vectrix&#x2F;matrices.create(rows, cols, values) 
+### create(rows, cols, values) 
 
 Factory for creating generic matrices.
 
 **Parameters**
 
-**rows**: , matrix rows
+| name | type | description |
+|------|------|-------------|
+| **rows** |  | matrix rows |
 
-**cols**: , matrix columsn
+| name | type | description |
+|------|------|-------------|
+| **cols** |  | matrix columsn |
 
-**values**: , matrix values as an array
+| name | type | description |
+|------|------|-------------|
+| **values** |  | matrix values as an array |
 
 **Returns**: , matrix
 

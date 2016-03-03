@@ -17,11 +17,17 @@ Performs a spherical linear interpolation between a and b
 
 **Parameters**
 
-**a**: , first quaternion
+| name | type | description |
+|------|------|-------------|
+| **a** |  | first quaternion |
 
-**b**: , second quaternion
+| name | type | description |
+|------|------|-------------|
+| **b** |  | second quaternion |
 
-**t**: , interval [0...1]
+| name | type | description |
+|------|------|-------------|
+| **t** |  | interval [0...1] |
 
 **Returns**: , quaternion
 
@@ -32,7 +38,9 @@ Finds the inverse of a quaternion by normalizing then inverting the quat
 
 **Parameters**
 
-**a**: , the input quaternion
+| name | type | description |
+|------|------|-------------|
+| **a** |  | the input quaternion |
 
 **Returns**: , quaternion
 
@@ -44,7 +52,9 @@ of (x,y,z,w) where x,y,z are the vector component and w is the scalar component.
 
 **Parameters**
 
-**vals**: , = [x,y,z,w] (default [0,0,0,1] = identity quaternion)
+| name | type | description |
+|------|------|-------------|
+| **vals** |  | = [x,y,z,w] (default [0,0,0,1] = identity quaternion) |
 
 **Returns**: , quaternion
 
@@ -62,7 +72,9 @@ Creates a quaternion, calculating the w value from provided x, y, z coordinates.
 
 **Parameters**
 
-**coords**: , array-like object containing x, y, and z coordinates
+| name | type | description |
+|------|------|-------------|
+| **coords** |  | array-like object containing x, y, and z coordinates |
 
 **Returns**: , quaternion
 

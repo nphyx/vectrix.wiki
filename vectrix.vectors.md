@@ -117,26 +117,30 @@ are available. vec2s only support x/y because r/g is not useful.
 
 
 
-### vectrix&#x2F;vectors.homogenous(a) 
+### homogenous(a) 
 
 Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so.
 
 **Parameters**
 
-**a**: `vector`, Homogenous coordinates for a vector. Note this does not return
-a vector because it's not really useful to do so.
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | Homogenous coordinates for a vector. Note this does not return
+a vector because it's not really useful to do so. |
 
 **Returns**: , matrix
 
 
-### vectrix&#x2F;vectors.normalize(a) 
+### normalize(a) 
 
 Normalize a vector.
 
 **Parameters**
 
-**a**: `vector`, vector to normalize
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | vector to normalize |
 
 **Returns**: , vector
 
@@ -147,67 +151,91 @@ vector.normalize(); // method style
 ```
 
 
-### vectrix&#x2F;vectors.lerp(a, b, t) 
+### lerp(a, b, t) 
 
 Perform a linear interpolation between two vectors.
 
 **Parameters**
 
-**a**: `vector`, first operand
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
 
-**b**: `vector`, second operand
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector` | second operand |
 
-**t**: `float`, interval
+| name | type | description |
+|------|------|-------------|
+| **t** | `float` | interval |
 
 **Returns**: , vector
 
 
-### vectrix&#x2F;vectors.cubic(a, b, c, d, t) 
+### cubic(a, b, c, d, t) 
 
 Perform a cubic bezier interpolation
 
 **Parameters**
 
-**a**: `vector`, start point
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | start point |
 
-**b**: `vector`, first control point
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector` | first control point |
 
-**c**: `vector`, second control point
+| name | type | description |
+|------|------|-------------|
+| **c** | `vector` | second control point |
 
-**d**: `vector`, end point
+| name | type | description |
+|------|------|-------------|
+| **d** | `vector` | end point |
 
-**t**: `float`, interval
+| name | type | description |
+|------|------|-------------|
+| **t** | `float` | interval |
 
 **Returns**: , vector
 
 
-### vectrix&#x2F;vectors.angle(a, b) 
+### angle(a, b) 
 
 Find the angle between two vectors in radians.
 
 **Parameters**
 
-**a**: `vector`, first operand
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
 
-**b**: `vector`, second operand
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector` | second operand |
 
 **Returns**: , vector
 
 
-### vectrix&#x2F;vectors.distance(a, b) 
+### distance(a, b) 
 
 Find the distance between two vectors.
 
 **Parameters**
 
-**a**: `vector`, first operand
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
 
-**b**: `vector`, second operand
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector` | second operand |
 
 **Returns**: `float`, distance
 
 
-### vectrix&#x2F;vectors.times(a, b) 
+### times(a, b) 
 
 Vector times product for matching vector types. Accepts vectors or generic arrays, 
 or defaults up to the matrix times product if the vectors don't match (which supports
@@ -215,28 +243,36 @@ vector*matrix and scalar products).
 
 **Parameters**
 
-**a**: `vector`, first operand
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
 
-**b**: `vector | float`, second operand
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector | float` | second operand |
 
 **Returns**: `matrix | float`, product of a and b
 
 
-### vectrix&#x2F;vectors.cross(a, b) 
+### cross(a, b) 
 
 Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0
 
 **Parameters**
 
-**a**: `vector`, first operand
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
 
-**b**: `vector | float`, second operand
+| name | type | description |
+|------|------|-------------|
+| **b** | `vector | float` | second operand |
 
 **Returns**: `vector`, cross product
 
 
-### vectrix&#x2F;vectors.create(len, args) 
+### create(len, args) 
 
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
@@ -244,28 +280,32 @@ ah, less convenient.
 
 **Parameters**
 
-**len**: `int`, [2...4] vector length
+| name | type | description |
+|------|------|-------------|
+| **len** | `int` | [2...4] vector length |
 
-**args**: `mixed`, values in any combination of array-like and scalar values
+| name | type | description |
+|------|------|-------------|
+| **args** | `mixed` | values in any combination of array-like and scalar values |
 
 **Returns**: `vector`
 
 
-### vectrix&#x2F;vectors.vec2() 
+### vec2() 
 
 Creates a 2d vector.
 
 **Returns**: `vector`
 
 
-### vectrix&#x2F;vectors.vec3() 
+### vec3() 
 
 Creates a 3d vector.
 
 **Returns**: `vector`
 
 
-### vectrix&#x2F;vectors.vec4() 
+### vec4() 
 
 Creates a 4d vector.
 
