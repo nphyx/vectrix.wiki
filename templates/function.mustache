@@ -1,4 +1,5 @@
-## {{name}}({{#paramsString}}{{paramsString}}{{/paramsString}}) {{#version}}{{version}}{{/version}} &#x21e8; {{#returns}}{{#typesString}}`{{typesString}}`{{/typesString}}{{/returns}}
+***
+### {{name}}({{#paramsString}}{{paramsString}}{{/paramsString}}) {{#version}}{{version}}{{/version}} &#x21e8; {{#returns}}{{#typesString}}`{{typesString}}`{{/typesString}}{{/returns}}
 
 {{#description}}
 {{{description}}}
@@ -18,7 +19,8 @@ Deprecated: {{{deprecated}}}
 {{#hasParams}}
 **Parameters**
 
-| name | type | description |{{/hasParams}}{{#params}}
+| name | type | description |
+|------|------|-------------|{{/hasParams}}{{#params}}
 | **{{name}}** | {{#typesString}}`{{typesString}}`{{/typesString}} | {{#description}}{{{description}}}{{/description}} |{{/params}}
 
 {{#returns}}
