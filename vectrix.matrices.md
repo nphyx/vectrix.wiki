@@ -17,6 +17,16 @@
 
  - [create](#create)
 
+ - [identity](#identity)
+
+ - [translation](#translation)
+
+ - [rotateY](#rotateY)
+
+ - [rotateX](#rotateX)
+
+ - [rotateZ](#rotateZ)
+
 # Description
 Matrices
 ========
@@ -237,6 +247,106 @@ Factory for creating generic matrices.
 | **values** | `array-like` | matrix values as an array |
 
 **Returns**: `matrix`
+
+***
+## identity
+### identity(n)  &#x21e8; `matrix`
+
+Creates an identity matrix of arbitrary dimensions.
+
+**Example**:
+```js
+matrices.create.identity();
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **n** | `int` | dimensions of the matrix |
+
+**Returns**: `matrix`identity matrix with dimensions n x n
+
+***
+## translation
+### translation(v)  &#x21e8; `matrix`
+
+Creates a translation matrix for a homogenous coordinate in 2D or 3D space.
+
+**Example**:
+```js
+matrices.create.identity();
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **v** | `vector` | vector representing the distance to translate |
+
+**Returns**: `matrix`3x3 or 4x4 matrix
+
+***
+## rotateY
+### rotateY(r)  &#x21e8; `matrix`
+
+Creates a rotation matrix around absolute Z axis of angle r.
+
+**Example**:
+```js
+matrices.create.rotateY();
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **r** | `radian` | angle as a radian |
+
+**Returns**: `matrix`3x3 matrix
+
+***
+## rotateX
+### rotateX(r)  &#x21e8; `matrix`
+
+Creates a rotation matrix around absolute Z axis of angle r.
+
+**Example**:
+```js
+matrices.create.rotateX();
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **r** | `radian` | angle as a radian |
+
+**Returns**: `matrix`3x3 matrix
+
+***
+## rotateZ
+### rotateZ(r)  &#x21e8; `matrix`
+
+Creates a rotation matrix around absolute Z axis of angle r.
+
+**Example**:
+```js
+matrices.create.rotateZ();
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **r** | `radian` | angle as a radian |
+
+**Returns**: `matrix`3x3 matrix
 
 
 
