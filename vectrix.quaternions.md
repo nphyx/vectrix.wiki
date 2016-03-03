@@ -1,5 +1,21 @@
 # Global
 
+* [Description &amp; Usage](#description)
+* [Functions](#functions)
+
+ - [defineAliases](#defineAliases)
+
+ - [slerp](#slerp)
+
+ - [invert](#invert)
+
+ - [create](#create)
+
+ - [identity](#identity)
+
+ - [fromXYZ](#fromXYZ)
+
+# Description
 
 
 
@@ -7,7 +23,8 @@
 
 #Functions
 ***
-### defineAliases()  &#x21e8; 
+### defineAliases
+defineAliases()  &#x21e8; 
 
 Adds x,y,z,w aliases to a quaternion.
 
@@ -18,7 +35,8 @@ Adds x,y,z,w aliases to a quaternion.
 
 
 ***
-### slerp(a, b, t)  &#x21e8; 
+### slerp
+slerp(a, b, t)  &#x21e8; 
 
 Performs a spherical linear interpolation between a and b
 
@@ -36,7 +54,8 @@ Performs a spherical linear interpolation between a and b
 
 
 ***
-### invert(a)  &#x21e8; 
+### invert
+invert(a)  &#x21e8; 
 
 Finds the inverse of a quaternion by normalizing then inverting the quat
 
@@ -52,7 +71,8 @@ Finds the inverse of a quaternion by normalizing then inverting the quat
 
 
 ***
-### create(vals)  &#x21e8; 
+### create
+create(vals)  &#x21e8; 
 
 Factory for creating quaternions. Quaternions are represented as 4 member arrays
 of (x,y,z,w) where x,y,z are the vector component and w is the scalar component.
@@ -69,7 +89,8 @@ of (x,y,z,w) where x,y,z are the vector component and w is the scalar component.
 
 
 ***
-### identity()  &#x21e8; 
+### identity
+identity()  &#x21e8; 
 
 Creates an identity quaternion [0,0,0,1].
 
@@ -81,7 +102,8 @@ Creates an identity quaternion [0,0,0,1].
 
 
 ***
-### fromXYZ(coords)  &#x21e8; 
+### fromXYZ
+fromXYZ(coords)  &#x21e8; 
 
 Creates a quaternion, calculating the w value from provided x, y, z coordinates.
 

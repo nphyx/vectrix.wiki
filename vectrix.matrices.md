@@ -1,5 +1,25 @@
 # vectrix&#x2F;matrices
 
+* [Description &amp; Usage](#description)
+* [Functions](#functions)
+
+ - [flatten](#flatten)
+
+ - [plus](#plus)
+
+ - [minus](#minus)
+
+ - [dot](#dot)
+
+ - [col](#col)
+
+ - [row](#row)
+
+ - [toArray](#toArray)
+
+ - [create](#create)
+
+# Description
 
 
 
@@ -7,7 +27,8 @@
 
 #Functions
 ***
-### flatten()  &#x21e8; 
+### flatten
+flatten()  &#x21e8; 
 
 Flattens an array. Used for flattening arguments passed to factories.
 
@@ -18,7 +39,8 @@ Flattens an array. Used for flattening arguments passed to factories.
 
 
 ***
-### plus(a, b)  &#x21e8; 
+### plus
+plus(a, b)  &#x21e8; 
 
 Add two matrices together.
 
@@ -35,7 +57,8 @@ Add two matrices together.
 
 
 ***
-### minus(a, b)  &#x21e8; 
+### minus
+minus(a, b)  &#x21e8; 
 
 Subtract matrices.
 
@@ -52,7 +75,8 @@ Subtract matrices.
 
 
 ***
-### dot(a, b)  &#x21e8; 
+### dot
+dot(a, b)  &#x21e8; 
 
 Multiply multiple matrices.
 
@@ -69,7 +93,8 @@ Multiply multiple matrices.
 
 
 ***
-### col(matrix, n)  &#x21e8; 
+### col
+col(matrix, n)  &#x21e8; 
 
 
 
@@ -85,7 +110,8 @@ Multiply multiple matrices.
 
 
 ***
-### row(matrix, n)  &#x21e8; 
+### row
+row(matrix, n)  &#x21e8; 
 
 
 
@@ -101,7 +127,8 @@ Multiply multiple matrices.
 
 
 ***
-### toArray()  &#x21e8; 
+### toArray
+toArray()  &#x21e8; 
 
 
 
@@ -112,7 +139,8 @@ Multiply multiple matrices.
 
 
 ***
-### create(rows, cols, values)  &#x21e8; 
+### create
+create(rows, cols, values)  &#x21e8; 
 
 Factory for creating generic matrices.
 

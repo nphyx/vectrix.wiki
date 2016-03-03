@@ -1,10 +1,36 @@
 # vectrix&#x2F;vectors
 
+* [Description &amp; Usage](#description)
+* [Functions](#functions)
+
+ - [homogenous](#homogenous)
+
+ - [normalize](#normalize)
+
+ - [lerp](#lerp)
+
+ - [cubic](#cubic)
+
+ - [angle](#angle)
+
+ - [distance](#distance)
+
+ - [times](#times)
+
+ - [cross](#cross)
+
+ - [create](#create)
+
+ - [vec2](#vec2)
+
+ - [vec3](#vec3)
+
+ - [vec4](#vec4)
+
+# Description
 The vectors module contains functions and objects related to 2d, 3d, and 4d vectors.
 Vectors are composed from columnar matrices, so they support all the methods that
 [[vectrix.matrices|matrices]] do.
-[Usage](#Usage)
-[Functions](#Functions)
 
 Usage
 -----
@@ -121,7 +147,8 @@ are available. vec2s only support x/y because r/g is not useful.
 
 #Functions
 ***
-### homogenous(a)  &#x21e8; `matrix`
+### homogenous
+homogenous(a)  &#x21e8; `matrix`
 
 Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so.
@@ -138,7 +165,8 @@ a vector because it's not really useful to do so.
 
 
 ***
-### normalize(a)  &#x21e8; `vector`
+### normalize
+normalize(a)  &#x21e8; `vector`
 
 Normalize a vector.
 
@@ -159,7 +187,8 @@ vector.normalize(); // method style
 
 
 ***
-### lerp(a, b, t)  &#x21e8; `vector`
+### lerp
+lerp(a, b, t)  &#x21e8; `vector`
 
 Perform a linear interpolation between two vectors.
 
@@ -177,7 +206,8 @@ Perform a linear interpolation between two vectors.
 
 
 ***
-### cubic(a, b, c, d, t)  &#x21e8; `vector`
+### cubic
+cubic(a, b, c, d, t)  &#x21e8; `vector`
 
 Perform a cubic bezier interpolation
 
@@ -197,7 +227,8 @@ Perform a cubic bezier interpolation
 
 
 ***
-### angle(a, b)  &#x21e8; `vector`
+### angle
+angle(a, b)  &#x21e8; `vector`
 
 Find the angle between two vectors in radians.
 
@@ -214,7 +245,8 @@ Find the angle between two vectors in radians.
 
 
 ***
-### distance(a, b)  &#x21e8; `float`
+### distance
+distance(a, b)  &#x21e8; `float`
 
 Find the distance between two vectors.
 
@@ -231,7 +263,8 @@ Find the distance between two vectors.
 
 
 ***
-### times(a, b)  &#x21e8; `matrix | float`
+### times
+times(a, b)  &#x21e8; `matrix | float`
 
 Vector times product for matching vector types. Accepts vectors or generic arrays, 
 or defaults up to the matrix times product if the vectors don't match (which supports
@@ -250,7 +283,8 @@ vector*matrix and scalar products).
 
 
 ***
-### cross(a, b)  &#x21e8; `vector`
+### cross
+cross(a, b)  &#x21e8; `vector`
 
 Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0
@@ -268,7 +302,8 @@ crossed with implicit z=0
 
 
 ***
-### create(len, args)  &#x21e8; `vector`
+### create
+create(len, args)  &#x21e8; `vector`
 
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
@@ -287,7 +322,8 @@ ah, less convenient.
 
 
 ***
-### vec2()  &#x21e8; `vector`
+### vec2
+vec2()  &#x21e8; `vector`
 
 Creates a 2d vector.
 
@@ -299,7 +335,8 @@ Creates a 2d vector.
 
 
 ***
-### vec3()  &#x21e8; `vector`
+### vec3
+vec3()  &#x21e8; `vector`
 
 Creates a 3d vector.
 
@@ -311,7 +348,8 @@ Creates a 3d vector.
 
 
 ***
-### vec4()  &#x21e8; `vector`
+### vec4
+vec4()  &#x21e8; `vector`
 
 Creates a 4d vector.
 
