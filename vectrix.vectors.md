@@ -16,8 +16,7 @@ Vectors are composed from columnar matrices, so they support all the methods tha
 a vector because it&#39;s not really useful to do so.</p>
 </dd>
 <dt><a href="#normalize">normalize(a)</a> ⇒</dt>
-<dd><p>Normalize a vector.</p>
-<pre><code class="lang-javascript">normalize(vector); // function style
+<dd><pre><code class="lang-javascript">normalize(vector); // function style
 vector.normalize(); // method style
 </code></pre>
 </dd>
@@ -69,14 +68,13 @@ a vector because it's not really useful to do so.
 
 <a name="normalize"></a>
 ## normalize(a) ⇒
-Normalize a vector.
-
 ```javascript
 normalize(vector); // function style
 vector.normalize(); // method style
 ```
 
 **Kind**: global function  
+**Summary**: Normalize a vector.  
 **Returns**: vector  
 
 | Param | Type | Description |
