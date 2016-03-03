@@ -9,8 +9,7 @@
 
 Flattens an array. Used for flattening arguments passed to factories.
 
-| name | type | description |
-|------|------|-------------|
+
 
 
 
@@ -25,7 +24,7 @@ Add two matrices together.
 | **a** |  | first matrix |
 | **b** |  | second matrix |
 
-**Returns**: , sum matrix
+**Returns**: sum matrix
 
 
 ### minus(a, b) 
@@ -39,7 +38,7 @@ Subtract matrices.
 | **a** |  | first matrix |
 | **b** |  | second matrix |
 
-**Returns**: , difference matrix
+**Returns**: difference matrix
 
 
 ### dot(a, b) 
@@ -53,7 +52,7 @@ Multiply multiple matrices.
 | **a** |  | first matrix |
 | **b** |  | second matrix |
 
-**Returns**: , matrix dot product
+**Returns**: matrix dot product
 
 
 ### col(matrix, n) 
@@ -65,7 +64,7 @@ Multiply multiple matrices.
 | **matrix** |  |  |
 | **n** |  | column number (zero indexed) |
 
-**Returns**: , a single column from a matrix
+**Returns**: a single column from a matrix
 
 
 ### row(matrix, n) 
@@ -77,15 +76,14 @@ Multiply multiple matrices.
 | **matrix** |  |  |
 | **n** |  | row number (zero indexed) |
 
-**Returns**: , a single row from a matrix
+**Returns**: a single row from a matrix
 
 
 ### toArray() 
 
-| name | type | description |
-|------|------|-------------|
 
-**Returns**: , matrix values as flat array
+
+**Returns**: matrix values as flat array
 
 
 ### create(rows, cols, values) 
@@ -100,7 +98,7 @@ Factory for creating generic matrices.
 | **cols** |  | matrix columsn |
 | **values** |  | matrix values as an array |
 
-**Returns**: , matrix
+**Returns**: matrix
 
 
 

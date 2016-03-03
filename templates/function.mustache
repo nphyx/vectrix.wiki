@@ -11,9 +11,8 @@ Deprecated: {{{deprecated}}}
 {{#hasParams}}
 **Parameters**
 
-{{/hasParams}}
 | name | type | description |
-|------|------|-------------|{{#params}}
+|------|------|-------------|{{/hasParams}}{{#params}}
 | **{{name}}** | {{#typesString}}`{{typesString}}`{{/typesString}} | {{#description}}{{{description}}}{{/description}} |{{/params}}
 
 {{#fires}}
@@ -21,7 +20,7 @@ Deprecated: {{{deprecated}}}
 
 {{/fires}}
 {{#returns}}
-**Returns**: {{#typesString}}`{{typesString}}`{{/typesString}}{{#description}}, {{{description}}}{{/description}}
+**Returns**: {{#typesString}}`{{typesString}}`{{/typesString}}{{#description}}{{{description}}}{{/description}}
 {{/returns}}
 
 {{#examples}}

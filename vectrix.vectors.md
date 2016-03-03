@@ -129,7 +129,7 @@ a vector because it's not really useful to do so.
 | **a** | `vector` | Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so. |
 
-**Returns**: , matrix
+**Returns**: matrix
 
 
 ### normalize(a) 
@@ -142,7 +142,7 @@ Normalize a vector.
 |------|------|-------------|
 | **a** | `vector` | vector to normalize |
 
-**Returns**: , vector
+**Returns**: vector
 
 **Example**:
 ```js
@@ -163,7 +163,7 @@ Perform a linear interpolation between two vectors.
 | **b** | `vector` | second operand |
 | **t** | `float` | interval |
 
-**Returns**: , vector
+**Returns**: vector
 
 
 ### cubic(a, b, c, d, t) 
@@ -180,7 +180,7 @@ Perform a cubic bezier interpolation
 | **d** | `vector` | end point |
 | **t** | `float` | interval |
 
-**Returns**: , vector
+**Returns**: vector
 
 
 ### angle(a, b) 
@@ -194,7 +194,7 @@ Find the angle between two vectors in radians.
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 
-**Returns**: , vector
+**Returns**: vector
 
 
 ### distance(a, b) 
@@ -208,7 +208,7 @@ Find the distance between two vectors.
 | **a** | `vector` | first operand |
 | **b** | `vector` | second operand |
 
-**Returns**: `float`, distance
+**Returns**: `float`distance
 
 
 ### times(a, b) 
@@ -224,7 +224,7 @@ vector*matrix and scalar products).
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
 
-**Returns**: `matrix | float`, product of a and b
+**Returns**: `matrix | float`product of a and b
 
 
 ### cross(a, b) 
@@ -239,7 +239,7 @@ crossed with implicit z=0
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
 
-**Returns**: `vector`, cross product
+**Returns**: `vector`cross product
 
 
 ### create(len, args) 
@@ -262,8 +262,7 @@ ah, less convenient.
 
 Creates a 2d vector.
 
-| name | type | description |
-|------|------|-------------|
+
 
 **Returns**: `vector`
 
@@ -272,8 +271,7 @@ Creates a 2d vector.
 
 Creates a 3d vector.
 
-| name | type | description |
-|------|------|-------------|
+
 
 **Returns**: `vector`
 
@@ -282,8 +280,7 @@ Creates a 3d vector.
 
 Creates a 4d vector.
 
-| name | type | description |
-|------|------|-------------|
+
 
 **Returns**: `vector`
 
