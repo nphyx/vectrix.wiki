@@ -128,6 +128,7 @@ a vector because it's not really useful to do so.
 |------|------|-------------|
 | **a** | `vector` | Homogenous coordinates for a vector. Note this does not return
 a vector because it's not really useful to do so. |
+
 **Returns**: , matrix
 
 
@@ -140,6 +141,7 @@ Normalize a vector.
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | vector to normalize |
+
 **Returns**: , vector
 
 **Example**:
@@ -158,10 +160,9 @@ Perform a linear interpolation between two vectors.
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | first operand |
-
 | **b** | `vector` | second operand |
-
 | **t** | `float` | interval |
+
 **Returns**: , vector
 
 
@@ -174,14 +175,11 @@ Perform a cubic bezier interpolation
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | start point |
-
 | **b** | `vector` | first control point |
-
 | **c** | `vector` | second control point |
-
 | **d** | `vector` | end point |
-
 | **t** | `float` | interval |
+
 **Returns**: , vector
 
 
@@ -194,8 +192,8 @@ Find the angle between two vectors in radians.
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | first operand |
-
 | **b** | `vector` | second operand |
+
 **Returns**: , vector
 
 
@@ -208,8 +206,8 @@ Find the distance between two vectors.
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | first operand |
-
 | **b** | `vector` | second operand |
+
 **Returns**: `float`, distance
 
 
@@ -224,8 +222,8 @@ vector*matrix and scalar products).
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | first operand |
-
 | **b** | `vector | float` | second operand |
+
 **Returns**: `matrix | float`, product of a and b
 
 
@@ -239,8 +237,8 @@ crossed with implicit z=0
 | name | type | description |
 |------|------|-------------|
 | **a** | `vector` | first operand |
-
 | **b** | `vector | float` | second operand |
+
 **Returns**: `vector`, cross product
 
 
@@ -255,8 +253,8 @@ ah, less convenient.
 | name | type | description |
 |------|------|-------------|
 | **len** | `int` | [2...4] vector length |
-
 | **args** | `mixed` | values in any combination of array-like and scalar values |
+
 **Returns**: `vector`
 
 
@@ -265,7 +263,9 @@ ah, less convenient.
 Creates a 2d vector.
 
 | name | type | description |
-|------|------|-------------|**Returns**: `vector`
+|------|------|-------------|
+
+**Returns**: `vector`
 
 
 ### vec3() 
@@ -273,7 +273,9 @@ Creates a 2d vector.
 Creates a 3d vector.
 
 | name | type | description |
-|------|------|-------------|**Returns**: `vector`
+|------|------|-------------|
+
+**Returns**: `vector`
 
 
 ### vec4() 
@@ -281,7 +283,9 @@ Creates a 3d vector.
 Creates a 4d vector.
 
 | name | type | description |
-|------|------|-------------|**Returns**: `vector`
+|------|------|-------------|
+
+**Returns**: `vector`
 
 
 
