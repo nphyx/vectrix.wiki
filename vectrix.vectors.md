@@ -19,6 +19,10 @@
 
  - [cross](#cross)
 
+ - [clamp](#clamp)
+
+ - [mut_clamp](#mut_clamp)
+
  - [vecToString](#vecToString)
 
  - [create](#create)
@@ -301,6 +305,41 @@ crossed with implicit z=0
 | **b** | `vector | float` | second operand |
 
 **Returns**: `vector`cross product
+
+***
+## clamp
+### clamp(a, minv, maxv, out)  &#x21e8; `vector`
+
+Restricts vector values to a range.
+
+**Example**:
+```js
+let v = vectors.create.vec3([-5,100, -22]).toString(); // vec2(-5,100)
+clamp(v, -10, 10); // vec2(-5, 10, -10);
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | vector to clamp |
+| **minv** | `float` | minimum value |
+| **maxv** | `float` | maximum value |
+| **out** | `vector` | output vector |
+
+**Returns**: `vector`clamped vector
+
+***
+## mut_clamp
+### mut_clamp()  &#x21e8; 
+
+Mutating version of [clamp](#clamp).
+
+
+
+
+
 
 ***
 ## vecToString
