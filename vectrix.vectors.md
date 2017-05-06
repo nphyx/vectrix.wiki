@@ -314,8 +314,8 @@ Restricts vector values to a range.
 
 **Example**:
 ```js
-let v = vectors.create.vec3([-5,100, -22]).toString(); // vec2(-5,100)
-clamp(v, -10, 10); // vec2(-5, 10, -10);
+let v = vectors.create.vec3([-5,100, -22]); // vec3(-5,100, -22)
+clamp(v, -10, 10); // vec3(-5, 10, -10);
 ```
 
 
@@ -332,7 +332,7 @@ clamp(v, -10, 10); // vec2(-5, 10, -10);
 
 ***
 ## mut_clamp
-### mut_clamp()  &#x21e8; 
+### mut_clamp()  &#x21e8; `vector`
 
 Mutating version of [clamp](#clamp).
 
@@ -340,6 +340,7 @@ Mutating version of [clamp](#clamp).
 
 
 
+**Returns**: `vector`the mutated vector
 
 ***
 ## vecToString
