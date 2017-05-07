@@ -435,7 +435,7 @@ vecToString(vectors.create.vec2([23,1])); // vec2(23.00, 1.00)
 
 ***
 ## create
-### create(len, args, (optional), offset)  &#x21e8; `vector`
+### create(len, args, buffer, offset)  &#x21e8; `vector`
 
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
@@ -459,7 +459,7 @@ create(2, [3.3, 3.2], new ArrayBuffer(3*4), 4); // vector[3.3,3.2] as view of Ar
 |------|------|-------------|
 | **len** | `int` | [2...4] vector length |
 | **args** | `mixed` | values in any combination of array-like and scalar values |
-| **(optional)** | `ArrayBuffer` | buffer an array buffer to create the vector on |
+| **buffer** | `ArrayBuffer` | (optional) an array buffer to create the vector on |
 | **offset** | `offset` | (optional) offset for the buffer, ignored if buffer is not supplied |
 
 **Returns**: `vector`
