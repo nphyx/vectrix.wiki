@@ -435,12 +435,22 @@ vecToString(vectors.create.vec2([23,1])); // vec2(23.00, 1.00)
 
 ***
 ## create
-### create(len, args)  &#x21e8; `vector`
+### create(len, args, buffer, offset)  &#x21e8; `vector`
 
 Creates a new vector. Note that vectors created directly with this function
 will not have convenience aliases, meaning they're initialized faster but...
-ah, less convenient.
+ah, less convenient. Can be supplied with an optional arraybuffer view and optional
+offset to that view as the last or last two parameters.
 
+**Example**:
+```js
+create(2); // vector[0,0]
+create(2, 3.3, 3.2); // vector[3.3,3.2]
+create(2, [3.3, 3.2]); // vector[3.3,3.2] from an array
+create(2, 3.3, 3.2, new ArrayBuffer(2*4)); // vector[3.3,3.2] as view of ArrayBuffer
+create(2, 3.3, 3.2, new ArrayBuffer(3*4), 4); // vector[3.3,3.2] as view of ArrayBuffer, offset by 4 bytes
+create(2, [3.3, 3.2], new ArrayBuffer(3*4), 4); // vector[3.3,3.2] as view of ArrayBuffer, offset by 4 bytes, from an array
+```
 
 
 **Parameters**
@@ -449,6 +459,8 @@ ah, less convenient.
 |------|------|-------------|
 | **len** | `int` | [2...4] vector length |
 | **args** | `mixed` | values in any combination of array-like and scalar values |
+| **buffer** | `ArrayBuffer` | an array buffer to create the vector in |
+| **offset** | `offset` | an array buffer to create the vector in |
 
 **Returns**: `vector`
 
@@ -456,7 +468,7 @@ ah, less convenient.
 ## vec2
 ### vec2()  &#x21e8; `vector`
 
-Creates a 2d vector.
+Creates a 2d vector. Curried version of [create](#create) with first argument presupplied.
 
 
 
@@ -468,7 +480,7 @@ Creates a 2d vector.
 ## vec3
 ### vec3()  &#x21e8; `vector`
 
-Creates a 3d vector.
+Creates a 3d vector. Curried version of [create](#create) with first argument presupplied.
 
 
 
@@ -480,7 +492,7 @@ Creates a 3d vector.
 ## vec4
 ### vec4()  &#x21e8; `vector`
 
-Creates a 4d vector.
+Creates a 4d vector. Curried version of [create](#create) with first argument presupplied.
 
 
 
