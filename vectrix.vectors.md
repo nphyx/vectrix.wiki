@@ -11,17 +11,23 @@
 
  - [cubic](#cubic)
 
+ - [times](#times)
+
+ - [times](#times)
+
  - [angle](#angle)
 
  - [distance](#distance)
-
- - [times](#times)
 
  - [cross](#cross)
 
  - [clamp](#clamp)
 
+ - [mut_copy](#mut_copy)
+
  - [mut_clamp](#mut_clamp)
+
+ - [magnitude](#magnitude)
 
  - [vecToString](#vecToString)
 
@@ -236,6 +242,44 @@ Perform a cubic bezier interpolation
 **Returns**: `vector`
 
 ***
+## times
+### times(a, b, out)  &#x21e8; `matrix | float`
+
+Vector product for matching vector types. Accepts vectors or generic arrays, 
+or defaults up to the matrix product if the vectors don't match (which supports
+vector*matrix and scalar products).
+
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
+| **b** | `vector | float` | second operand |
+| **out** | `vector` | out vector |
+
+**Returns**: `matrix | float`product of a and b
+
+***
+## times
+### times(a, b)  &#x21e8; `matrix | float`
+
+Mutating version of [times](#times).
+Note that non-scalar values of b will mutate a to a scalar, be careful!
+
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | first operand |
+| **b** | `vector | float` | second operand |
+
+**Returns**: `matrix | float`product of a and b
+
+***
 ## angle
 ### angle(a, b)  &#x21e8; `vector`
 
@@ -270,25 +314,6 @@ Find the distance between two vectors.
 **Returns**: `float`distance
 
 ***
-## times
-### times(a, b)  &#x21e8; `matrix | float`
-
-Vector times product for matching vector types. Accepts vectors or generic arrays, 
-or defaults up to the matrix times product if the vectors don't match (which supports
-vector*matrix and scalar products).
-
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `vector` | first operand |
-| **b** | `vector | float` | second operand |
-
-**Returns**: `matrix | float`product of a and b
-
-***
 ## cross
 ### cross(a, b)  &#x21e8; `vector`
 
@@ -310,12 +335,14 @@ crossed with implicit z=0
 ## clamp
 ### clamp(a, minv, maxv, out)  &#x21e8; `vector`
 
-Restricts vector values to a range.
+Restricts scalar or vector values to a range.
 
 **Example**:
 ```js
 let v = vectors.create.vec3([-5,100, -22]); // vec3(-5,100, -22)
 clamp(v, -10, 10); // vec3(-5, 10, -10);
+let s = 23.0;
+clamp(s, 0, 5); // 5
 ```
 
 
@@ -323,12 +350,35 @@ clamp(v, -10, 10); // vec3(-5, 10, -10);
 
 | name | type | description |
 |------|------|-------------|
-| **a** | `vector` | vector to clamp |
+| **a** | `vector` | vector or scalar to clamp |
 | **minv** | `float` | minimum value |
 | **maxv** | `float` | maximum value |
 | **out** | `vector` | output vector |
 
 **Returns**: `vector`clamped vector
+
+***
+## mut_copy
+### mut_copy(a, b)  &#x21e8; `vector`
+
+Copies values from second operand into first.
+
+**Example**:
+```js
+let v = vec3(1,2,3);
+let v2 = vec2(31,6);
+copy(v, v2); // vec3(31,6,3);
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | vector to copy into |
+| **b** | `vector` | vector to copy from |
+
+**Returns**: `vector`a, with copied values
 
 ***
 ## mut_clamp
@@ -341,6 +391,26 @@ Mutating version of [clamp](#clamp).
 
 
 **Returns**: `vector`the mutated vector
+
+***
+## magnitude
+### magnitude(a)  &#x21e8; `float`
+
+Calculate the magnitude of a vector.
+
+**Example**:
+```js
+magnitude(vec3(2,3,6)); // ~6.16
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | operand |
+
+**Returns**: `float`magnitude of a
 
 ***
 ## vecToString

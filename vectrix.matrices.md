@@ -5,7 +5,9 @@
 
  - [plus](#plus)
 
- - [minus](#minus)
+ - [mut_plus](#mut_plus)
+
+ - [mut_minus](#mut_minus)
 
  - [dot](#dot)
 
@@ -98,7 +100,7 @@ first.col(1); // matrix(1,2,[2,4])
 #Functions
 ***
 ## plus
-### plus(a, b)  &#x21e8; `matrix`
+### plus(a, b, out)  &#x21e8; `matrix`
 
 Add two matrices together.
 
@@ -115,20 +117,16 @@ matrix.plus(anotherMatrix); // method
 |------|------|-------------|
 | **a** | `matrix` | first matrix |
 | **b** | `matrix` | second matrix |
+| **out** | `matrix` | out value (optional) |
 
 **Returns**: `matrix`
 
 ***
-## minus
-### minus(a, b)  &#x21e8; `matrix`
+## mut_plus
+### mut_plus(a, b, out)  &#x21e8; `matrix`
 
-Subtract matrices.
+Mutating version of [plus](#plus).
 
-**Example**:
-```js
-minus(matrix, anotherMatrix); // function
-matrix.minus(anotherMatrix); // method
-```
 
 
 **Parameters**
@@ -137,6 +135,25 @@ matrix.minus(anotherMatrix); // method
 |------|------|-------------|
 | **a** | `matrix` | first matrix |
 | **b** | `matrix` | second matrix |
+| **out** | `matrix` | out value (optional) |
+
+**Returns**: `matrix`
+
+***
+## mut_minus
+### mut_minus(a, b, out)  &#x21e8; `matrix`
+
+Mutating version of [minus](#plus).
+
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `matrix` | first matrix |
+| **b** | `matrix` | second matrix |
+| **out** | `matrix` | out value (optional) |
 
 **Returns**: `matrix`
 
