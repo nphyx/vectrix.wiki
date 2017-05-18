@@ -141,7 +141,7 @@ quaternions.create([4.0, 10.0, 3.0, 1.0]).normalize(); // quaternion(0.36, 0.89,
 
 ***
 ## create
-### create(vals)  &#x21e8; `quaternion`
+### create(vals, buffer, offset)  &#x21e8; `quaternion`
 
 Factory for creating quaternions. Quaternions are represented as 4 member arrays
 of (x,y,z,w) where x,y,z are the vector component and w is the scalar component.
@@ -157,6 +157,8 @@ quaternions.create([0.4, 32.1, 9.0, 1.0]); // quaternion(0.40, 32.10, 9.00, 1.00
 | name | type | description |
 |------|------|-------------|
 | **vals** | `array(4)` | [x,y,z,w] (default [0,0,0,1] = identity quaternion) |
+| **buffer** | `ArrayBuffer` | (optional) an array buffer to create the vector on |
+| **offset** | `offset` | (optional) offset for the buffer, ignored if buffer is not supplied |
 
 **Returns**: `quaternion`
 

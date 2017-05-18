@@ -3,33 +3,17 @@
 * [Description &amp; Usage](#description)
 * [Functions](#functions)
 
+ - [flatten](#flatten)
+
  - [plus](#plus)
 
  - [mut_plus](#mut_plus)
 
  - [mut_minus](#mut_minus)
 
- - [dot](#dot)
-
- - [col](#col)
-
- - [row](#row)
-
  - [toArray](#toArray)
 
- - [matToString](#matToString)
-
  - [create](#create)
-
- - [identity](#identity)
-
- - [translation](#translation)
-
- - [rotateY](#rotateY)
-
- - [rotateX](#rotateX)
-
- - [rotateZ](#rotateZ)
 
 # Description
 Require the module:
@@ -99,6 +83,22 @@ first.col(1); // matrix(1,2,[2,4])
 
 #Functions
 ***
+## flatten
+### flatten(a)  &#x21e8; `mixed`
+
+Flattens an array. Used for flattening arguments passed to factories.
+
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `mixed` | an array, array-like, or object that can be flattened |
+
+**Returns**: `mixed`flat version of input
+
+***
 ## plus
 ### plus(a, b, out)  &#x21e8; `matrix`
 
@@ -143,7 +143,7 @@ Mutating version of [plus](#plus).
 ## mut_minus
 ### mut_minus(a, b, out)  &#x21e8; `matrix`
 
-Mutating version of [minus](#plus).
+Mutating version of [minus](#minus).
 
 
 
@@ -156,72 +156,6 @@ Mutating version of [minus](#plus).
 | **out** | `matrix` | out value (optional) |
 
 **Returns**: `matrix`
-
-***
-## dot
-### dot(a, b)  &#x21e8; `matrix`
-
-Multiply matrices.
-
-**Example**:
-```js
-dot(matrix, anotherMatrix); // function 
-matrix.dot(anotherMatrix); // method
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `matrix` | first matrix |
-| **b** | `matrix` | second matrix |
-
-**Returns**: `matrix`
-
-***
-## col
-### col(a, column)  &#x21e8; `matrix`
-
-Get a single column from a matrix.
-
-**Example**:
-```js
-col(matrix, 2); // function
-matrix.col(2); // method
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `matrix` | source matrix |
-| **column** | `n` | number (zero indexed) |
-
-**Returns**: `matrix`a single column from the source matrix
-
-***
-## row
-### row(a, row)  &#x21e8; `matrix`
-
-Get a single row from a matrix.
-
-**Example**:
-```js
-row(matrix, 2); // function
-matrix.row(2); // method
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `matrix` | source matrix |
-| **row** | `n` | number (zero indexed) |
-
-**Returns**: `matrix`a single row from the source matrix
 
 ***
 ## toArray
@@ -245,29 +179,8 @@ matrix.toArray(); // method
 **Returns**: `array`values as flat array
 
 ***
-## matToString
-### matToString(a)  &#x21e8; `string`
-
-Get a nicely formatted string representation of a matrix.
-
-**Example**:
-```js
-matToString(matrix); // function
-matrix.toString(); // method
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `matrix` | Get a nicely formatted string representation of a matrix. |
-
-**Returns**: `string`
-
-***
 ## create
-### create(rows, cols, values)  &#x21e8; `matrix`
+### create(rows, cols, values, buffer, offset)  &#x21e8; `matrix`
 
 Factory for creating generic matrices.
 
@@ -278,111 +191,12 @@ Factory for creating generic matrices.
 | name | type | description |
 |------|------|-------------|
 | **rows** | `int` | matrix rows |
-| **cols** | `int` | matrix columsn |
-| **values** | `array-like` | matrix values as an array |
+| **cols** | `int` | matrix columns |
+| **values** | `mixed` | (optional) matrix values as an array-like object |
+| **buffer** | `ArrayBuffer` | (optional) pre-supplied ArrayBuffer |
+| **offset** | `int` | (optional) offset for buffer |
 
 **Returns**: `matrix`
-
-***
-## identity
-### identity(n)  &#x21e8; `matrix`
-
-Creates an identity matrix of arbitrary dimensions.
-
-**Example**:
-```js
-matrices.create.identity(4); // a 4x4 identity matrix
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **n** | `int` | dimensions of the matrix |
-
-**Returns**: `matrix`identity matrix
-
-***
-## translation
-### translation(v)  &#x21e8; `matrix`
-
-Creates a translation matrix for a homogenous coordinate in 2D or 3D space.
-
-**Example**:
-```js
-let vec = vectors.create.vec3(3,4,5).toHomogenous();
-matrices.create.identity(vec); // translates by 3x, 4y, 5z
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **v** | `vector` | vector representing the distance to translate |
-
-**Returns**: `matrix`3x3 or 4x4 matrix
-
-***
-## rotateY
-### rotateY(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute Y axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateY(1.5708); // 90 degree rotation around Y axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
-
-***
-## rotateX
-### rotateX(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute X axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateX(1.5708); // 90 degree rotation around X axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
-
-***
-## rotateZ
-### rotateZ(r)  &#x21e8; `matrix`
-
-Creates a rotation matrix around absolute Z axis of angle r.
-
-**Example**:
-```js
-matrices.create.rotateZ(1.5708); // 90 degree rotation around Z axis
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **r** | `radian` | angle as a radian |
-
-**Returns**: `matrix`3x3 matrix
 
 
 

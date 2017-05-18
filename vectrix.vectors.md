@@ -3,6 +3,8 @@
 * [Description &amp; Usage](#description)
 * [Functions](#functions)
 
+ - [mut_copy](#mut_copy)
+
  - [homogenous](#homogenous)
 
  - [normalize](#normalize)
@@ -23,13 +25,11 @@
 
  - [clamp](#clamp)
 
- - [mut_copy](#mut_copy)
-
  - [mut_clamp](#mut_clamp)
 
  - [magnitude](#magnitude)
 
- - [vecToString](#vecToString)
+ - [toString](#toString)
 
  - [create](#create)
 
@@ -166,6 +166,29 @@ are available. vec2s only support x/y because r/g is not useful.
 
 #Functions
 ***
+## mut_copy
+### mut_copy(a, b)  &#x21e8; `vector`
+
+Copies values from second operand into first.
+
+**Example**:
+```js
+let v = vec3(1,2,3);
+let v2 = vec2(31,6);
+copy(v, v2); // vec3(31,6,3);
+```
+
+
+**Parameters**
+
+| name | type | description |
+|------|------|-------------|
+| **a** | `vector` | vector to copy into |
+| **b** | `vector` | vector to copy from |
+
+**Returns**: `vector`a, with copied values
+
+***
 ## homogenous
 ### homogenous(a)  &#x21e8; `matrix`
 
@@ -265,8 +288,8 @@ vector*matrix and scalar products).
 ## times
 ### times(a, b)  &#x21e8; `matrix | float`
 
-Mutating version of [times](#times).
-Note that non-scalar values of b will mutate a to a scalar, be careful!
+Mutating version of [times](#times). Note that a is mutated only when a is a vector
+and b is a scalar.
 
 
 
@@ -277,7 +300,7 @@ Note that non-scalar values of b will mutate a to a scalar, be careful!
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
 
-**Returns**: `matrix | float`product of a and b
+**Returns**: `matrix | float`mutated a, product of a and b
 
 ***
 ## angle
@@ -315,7 +338,7 @@ Find the distance between two vectors.
 
 ***
 ## cross
-### cross(a, b)  &#x21e8; `vector`
+### cross(a, b, out)  &#x21e8; `Float32Array(3)`
 
 Vector cross products are technically only defined for 3D, but 2D can be
 crossed with implicit z=0
@@ -328,8 +351,9 @@ crossed with implicit z=0
 |------|------|-------------|
 | **a** | `vector` | first operand |
 | **b** | `vector | float` | second operand |
+| **out** | `vec3` | parameter |
 
-**Returns**: `vector`cross product
+**Returns**: `Float32Array(3)`cross product
 
 ***
 ## clamp
@@ -356,29 +380,6 @@ clamp(s, 0, 5); // 5
 | **out** | `vector` | output vector |
 
 **Returns**: `vector`clamped vector
-
-***
-## mut_copy
-### mut_copy(a, b)  &#x21e8; `vector`
-
-Copies values from second operand into first.
-
-**Example**:
-```js
-let v = vec3(1,2,3);
-let v2 = vec2(31,6);
-copy(v, v2); // vec3(31,6,3);
-```
-
-
-**Parameters**
-
-| name | type | description |
-|------|------|-------------|
-| **a** | `vector` | vector to copy into |
-| **b** | `vector` | vector to copy from |
-
-**Returns**: `vector`a, with copied values
 
 ***
 ## mut_clamp
@@ -413,15 +414,15 @@ magnitude(vec3(2,3,6)); // ~6.16
 **Returns**: `float`magnitude of a
 
 ***
-## vecToString
-### vecToString(a)  &#x21e8; `string`
+## toString
+### toString(a)  &#x21e8; `string`
 
 Get a string representation of a vector.
 
 **Example**:
 ```js
 vectors.create.vec2([23,1]).toString(); // vec2(23.00, 1.00)
-vecToString(vectors.create.vec2([23,1])); // vec2(23.00, 1.00)
+vectors.toString(vectors.create.vec2([23,1])); // vec2(23.00, 1.00)
 ```
 
 
